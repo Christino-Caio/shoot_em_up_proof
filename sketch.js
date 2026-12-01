@@ -6,7 +6,9 @@ async function setup() {
   Controles.carregar(dadosControles);
   
   n1 = new Nave(200, 200, 50, 50, 3);
+  n1.setEnergia(25);
   n2 = new Nave(200, 100, 50, 50, 3);
+  n2.setEnergia(25);
 }
 
 function draw() {
@@ -48,7 +50,7 @@ function draw() {
         let d = n2.getEnergia();
         d--;
         n2.setEnergia(d);
-        console.log(n2.getEnergia());
+        console.log(int(n2.getEnergia()));
       }
     }
   }
