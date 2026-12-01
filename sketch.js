@@ -44,6 +44,11 @@ function draw() {
     if (Colisor.verificar(municao[i], n2)) {
       if (municao[i].getTipo() === "Bala" && n2.getTipo() === "Nave") {
         console.log("Uma bala atingiu uma nave!");
+
+        let d = n2.getEnergia();
+        d--;
+        n2.setEnergia(d);
+        console.log(n2.getEnergia());
       }
     }
   }
